@@ -1,0 +1,55 @@
+operation,affected_rows,rows,columns
+Input,1206,1206,11
+Repeated IDs beyond first,6,1206,11
+Remove identical copies,6,1200,11
+Conflicting IDs,0,1200,11
+Trim application_id,0,1200,11
+Trim applied_on,0,1200,11
+Trim role_category,0,1200,11
+Trim work_mode,0,1200,11
+Trim source,0,1200,11
+Trim shortlisted,0,1200,11
+Trim interviewed,0,1200,11
+Trim hired,0,1200,11
+Missing application_id after deduplication,0,1200,11
+Missing applied_on after deduplication,0,1200,11
+Missing role_category after deduplication,0,1200,11
+Missing work_mode after deduplication,0,1200,11
+Missing stipend_inr_month after deduplication,0,1200,11
+Missing source after deduplication,15,1200,11
+Missing steps_done after deduplication,0,1200,11
+Missing shortlisted after deduplication,0,1200,11
+Missing interviewed after deduplication,0,1200,11
+Missing hired after deduplication,0,1200,11
+Missing days_to_first_reply after deduplication,234,1200,11
+Missing required fields,0,1200,11
+Invalid ID,0,1200,11
+Standardize case and separators in role_category,0,1200,11
+Unexpected role_category,0,1200,11
+Standardize case and separators in work_mode,9,1200,11
+Unexpected work_mode,0,1200,11
+Standardize case and separators in source,0,1200,11
+Label absent source unknown,15,1200,11
+Unexpected source,0,1200,11
+Standardize case and separators in shortlisted,0,1200,11
+Unexpected shortlisted,0,1200,11
+Standardize case and separators in interviewed,0,1200,11
+Unexpected interviewed,0,1200,11
+Standardize case and separators in hired,0,1200,11
+Unexpected hired,0,1200,11
+Invalid or outside quarter,0,1200,11
+Parse application dates,1200,1200,11
+Negative or fractional steps_done,0,1200,11
+Validate integer format for steps_done,1200,1200,11
+Negative or fractional stipend_inr_month,0,1200,11
+Validate integer format for stipend_inr_month,1200,1200,11
+Negative or fractional days_to_first_reply,0,1200,11
+Validate integer format for days_to_first_reply,966,1200,11
+Steps above four,0,1200,11
+Interview without shortlist,0,1200,11
+Hire without interview,0,1200,11
+Shortlisted without reply,0,1200,11
+Keep blank delays as pending,234,1200,11
+Classify zero as unpaid in analysis,466,1200,11
+Retain replies over 14 days,30,1200,11
+Output,1200,1200,11
