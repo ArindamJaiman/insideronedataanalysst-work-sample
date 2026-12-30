@@ -1,19 +1,35 @@
 # Student job board | July–September 2026
 
-Open [the one-page review](outputs/manager_report.pdf) for the October employer reminder test. The [chart](outputs/chart.png) shows hiring efficiency and volume.
+## Team note — Running the job board analysis
 
-## Reproduce
+Hi team, you can read the [one-page report](outputs/manager_report.pdf), view the [chart](outputs/chart.png), or check the [results table](outputs/results.csv) directly on GitHub.
 
-From the extracted insiderone-analysis folder, use Python 3.12 (tested with 3.12.8) and an activated virtual environment. On Windows PowerShell run
+### Set up once on Windows
+
+Install Python 3.12, extract [Data_Analyst_Work_Sample.zip](Data_Analyst_Work_Sample.zip), and open PowerShell in the extracted `insiderone-analysis` folder. If you cloned the repository, open PowerShell in the repository root.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python main.py
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-On macOS or Linux use `source .venv/bin/activate` for activation. After installation the included [source CSV](https://www.insiderone.in/work-samples/data/job-board-applications.csv) supports offline execution. The pipeline reads the bundled snapshot in data/raw and regenerates data/processed and outputs. Run `python -m notebook` and select notebooks/analysis.ipynb, then Run All using the same environment. The notebook also regenerates the exports and checks every table against results.csv.
+### Refresh the analysis
+
+Run this command from the same folder whenever you want to regenerate the files.
+
+```powershell
+.\.venv\Scripts\python.exe main.py
+```
+
+The [source CSV](https://www.insiderone.in/work-samples/data/job-board-applications.csv) is included in `data/raw`, so you can run offline after setup. The report, chart, results, and [cleaning log](outputs/cleaning_log.csv) go into `outputs`. The [cleaned CSV](data/processed/cleaned_applications.csv) goes into `data/processed`.
+
+### Explore the calculations
+
+Run `.\.venv\Scripts\python.exe -m notebook`, open [notebooks/analysis.ipynb](notebooks/analysis.ipynb), and select **Run All**. The notebook refreshes the outputs and checks each table against `results.csv`.
+
+### macOS and Linux
+
+Create the environment with `python3.12 -m venv .venv` and activate it with `source .venv/bin/activate`. Run `python -m pip install -r requirements.txt` once. Use `python main.py` to refresh the analysis or `python -m notebook` to open Jupyter.
 
 ## Audit
 
